@@ -1,5 +1,5 @@
 # CampusTwin 🏫🎮
-**A 3D digital twin of the RGIPT Jais campus that you can explore right in your browser — no install needed.**
+**A 3D digital twin of the RGIPT Bengaluru campus that you can explore right in your browser — no install needed.**
 
 ### ▶️ [Play it here](https://23ev3016-byte.github.io/campus-tour/)
 
