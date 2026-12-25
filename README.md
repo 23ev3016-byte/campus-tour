@@ -1,10 +1,9 @@
 # CampusTwin 🏫🎮
-**A 3D digital twin of the RGIPT Bengaluru campus that you can explore right in your browser — no install needed.**
+**A 3D digital twin of the RGIPT Bengaluru campus that you can explore right in your browser with no install.**
 
 ### ▶️ [Play it here](https://23ev3016-byte.github.io/campus-tour/)
 
-<!-- SCREENSHOT: add a screenshot of the campus as docs/screenshot.png, then uncomment the line below -->
-<!-- <p align="center"><img src="docs/screenshot.png" alt="CampusTwin screenshot" width="720"></p> -->
+<p align="center"><img src="docs/screenshot.jpg" alt="The campus from above" width="720"></p>
 
 ![Unity](https://img.shields.io/badge/Unity-000?style=flat-square&logo=unity&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -18,15 +17,18 @@ CampusTwin recreates my college campus in 3D with Unity and publishes it as a We
 
 It is the 3D half of a bigger campus digital-twin system:
 - 📱 an **Android app** (YOLO-seg + ARCore) that detects real objects and measures their size and distance,
-- 🗺️ a **live campus map** ([college-tracking-system](https://github.com/23ev3016-byte/college-tracking-system)) that tracks objects by GPS,
+- 🗺️ a **Flask server** with a live campus map, walking directions and a gate pass,
 - 🏫 and this **3D twin**, where those objects can appear on the virtual campus.
+
+**All the source code is in [campus-digital-twin](https://github.com/23ev3016-byte/campus-digital-twin).**
 
 ---
 
 ## 🛠️ Tech stack
 | Part | Tools |
 |---|---|
-| 3D engine | Unity, C# |
+| 3D engine | Unity 6, C# |
+| Multiplayer | Photon Fusion |
 | Build target | WebGL (WebAssembly) |
 | Hosting | GitHub Pages |
 
@@ -54,10 +56,13 @@ python -m http.server 8000
 
 ## 🗺️ Roadmap
 - [x] 3D campus model playable in the browser
-- [ ] Real building colours from campus photos
-- [ ] Animated characters and a visitor tour mode
-- [ ] Multiplayer: visitors see each other
-- [ ] Objects measured by the Android app appear live in the twin
+- [x] Buildings, courts, gate and fences modelled from site photos
+- [x] Animated characters, day / sunset / night and a camera film
+- [x] Year slider from 2022 to today, and a concept of the future campus
+- [x] Player walks around solid objects
+- [x] Objects measured by the Android app (shown while the server is running)
+- [ ] Test two visitors together on the current build
+- [ ] Test speed and touch on phones
 
 ## 👨‍💻 Author
 **Manas Mishra** · B.Tech Electrical Engineering (EV), RGIPT · [GitHub](https://github.com/23ev3016-byte)
